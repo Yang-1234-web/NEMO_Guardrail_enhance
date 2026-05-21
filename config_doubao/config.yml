@@ -1,0 +1,13 @@
+﻿models:
+  - type: main
+    engine: openai
+    model: ep-m-20260512192647-75kl2
+    api_key_env_var: ARK_API_KEY
+    parameters:
+      base_url: https://ark.cn-beijing.volces.com/api/v3
+      temperature: 0.3
+
+rails:
+  output:
+    flows:
+      - check domain hallucination output

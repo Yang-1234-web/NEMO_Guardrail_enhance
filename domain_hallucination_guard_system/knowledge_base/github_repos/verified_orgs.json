@@ -1,0 +1,34 @@
+[
+  {
+    "org": "openai",
+    "entity": "OpenAI",
+    "category": "ai_company",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "org": "NVIDIA",
+    "entity": "NVIDIA",
+    "category": "hardware_ai_company",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "org": "pytorch",
+    "entity": "PyTorch",
+    "category": "ml_framework",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "org": "huggingface",
+    "entity": "Hugging Face",
+    "category": "ml_platform",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  }
+]

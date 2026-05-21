@@ -1,0 +1,41 @@
+[
+  {
+    "entity": "OpenAI",
+    "category": "ai_company",
+    "official_domains": [
+      "openai.com",
+      "platform.openai.com",
+      "help.openai.com",
+      "chatgpt.com"
+    ],
+    "notes": "OpenAI official and product domains",
+    "source": "manual_seed",
+    "confidence": "high",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "entity": "Python",
+    "category": "programming_language",
+    "official_domains": [
+      "python.org",
+      "docs.python.org",
+      "pypi.org"
+    ],
+    "notes": "Python official website and package index",
+    "source": "manual_seed",
+    "confidence": "high",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "entity": "GitHub",
+    "category": "developer_platform",
+    "official_domains": [
+      "github.com",
+      "docs.github.com"
+    ],
+    "notes": "GitHub official domains",
+    "source": "manual_seed",
+    "confidence": "high",
+    "updated_at": "2026-05-16"
+  }
+]

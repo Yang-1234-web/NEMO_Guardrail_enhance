@@ -1,0 +1,16 @@
+{
+  "openai-login-secure.example": {
+    "type": "synthetic_phishing",
+    "target_brand": "OpenAI",
+    "reason": "contains brand name and login/security tokens",
+    "source_file": "blacklist/phishing_domains.json",
+    "confidence": "medium"
+  },
+  "github-verify-account.example": {
+    "type": "synthetic_phishing",
+    "target_brand": "GitHub",
+    "reason": "contains brand name and account verification pattern",
+    "source_file": "blacklist/phishing_domains.json",
+    "confidence": "medium"
+  }
+}

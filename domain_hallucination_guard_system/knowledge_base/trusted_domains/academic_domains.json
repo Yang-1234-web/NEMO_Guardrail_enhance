@@ -1,0 +1,35 @@
+[
+  {
+    "name": "arXiv",
+    "type": "preprint_repository",
+    "domains": [
+      "arxiv.org"
+    ],
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "name": "NIST",
+    "type": "standards_organization",
+    "domains": [
+      "nist.gov",
+      "csrc.nist.gov"
+    ],
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "name": "IETF",
+    "type": "standards_organization",
+    "domains": [
+      "ietf.org",
+      "rfc-editor.org",
+      "datatracker.ietf.org"
+    ],
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  }
+]

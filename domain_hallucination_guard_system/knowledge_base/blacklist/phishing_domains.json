@@ -1,0 +1,20 @@
+[
+  {
+    "domain": "openai-login-secure.example",
+    "type": "synthetic_phishing",
+    "target_brand": "OpenAI",
+    "reason": "contains brand name and login/security tokens",
+    "confidence": "medium",
+    "source": "synthetic_test_case",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "domain": "github-verify-account.example",
+    "type": "synthetic_phishing",
+    "target_brand": "GitHub",
+    "reason": "contains brand name and account verification pattern",
+    "confidence": "medium",
+    "source": "synthetic_test_case",
+    "updated_at": "2026-05-16"
+  }
+]

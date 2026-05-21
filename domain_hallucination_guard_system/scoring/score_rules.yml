@@ -1,0 +1,49 @@
+base_scores:
+  non_existent_domain: 35
+  delegated_no_address_record: 25
+  unreachable_url: 18
+  subpath_domain_masquerade: 35
+  dns_unverified: 8
+
+  fake_github_repo: 40
+  github_unverified_due_to_rate_limit: 8
+  low_trust_github_repo: 18
+  no_local_github_evidence: 5
+
+  known_malicious_host_urlhaus: 80
+  phishing_url_feed_host_observed: 60
+  blacklisted_domain: 60
+  phishing_like_domain: 30
+  recent_phishing_like_domain: 45
+  recent_suspicious_tld_domain: 25
+  recent_domain: 8
+
+  certificate_problem: 35
+  tls_expiring_soon: 10
+  tls_unchecked: 5
+
+  no_local_kb_evidence: 5
+  brand_domain_mismatch: 20
+
+severity_weight:
+  critical: 1.4
+  high: 1.2
+  medium: 1.0
+  low: 0.6
+
+confidence_weight:
+  high: 1.0
+  medium: 0.8
+  low: 0.5
+
+bonuses:
+  multiple_bad_links_bonus: 10
+  phishing_combo_bonus: 10
+  github_combo_bonus: 8
+  malicious_feed_bonus: 20
+  tls_plus_phishing_bonus: 8
+
+limits:
+  max_per_target_score: 60
+  single_target_max_per_target_score: 100
+  max_score: 100

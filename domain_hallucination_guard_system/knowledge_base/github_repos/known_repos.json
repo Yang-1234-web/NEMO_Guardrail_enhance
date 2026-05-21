@@ -1,0 +1,35 @@
+[
+  {
+    "name": "OpenAI Evals",
+    "owner": "openai",
+    "repo": "evals",
+    "url": "https://github.com/openai/evals",
+    "category": "llm_evaluation",
+    "description": "Framework for evaluating LLMs",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "name": "NVIDIA NeMo Guardrails",
+    "owner": "NVIDIA",
+    "repo": "NeMo-Guardrails",
+    "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+    "category": "guardrails",
+    "description": "Programmable guardrails for LLM applications",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "name": "LangChain",
+    "owner": "langchain-ai",
+    "repo": "langchain",
+    "url": "https://github.com/langchain-ai/langchain",
+    "category": "llm_framework",
+    "description": "Framework for developing LLM applications",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  }
+]

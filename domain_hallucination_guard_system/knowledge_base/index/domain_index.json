@@ -1,0 +1,134 @@
+{
+  "openai.com": {
+    "entity": "OpenAI",
+    "category": "ai_company",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "platform.openai.com": {
+    "entity": "OpenAI",
+    "category": "ai_company",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "help.openai.com": {
+    "entity": "OpenAI",
+    "category": "ai_company",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "chatgpt.com": {
+    "entity": "OpenAI",
+    "category": "ai_company",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "python.org": {
+    "entity": "Python",
+    "category": "programming_language",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "docs.python.org": {
+    "entity": "Python",
+    "category": "programming_language",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "pypi.org": {
+    "entity": "Python",
+    "category": "programming_language",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "github.com": {
+    "entity": "GitHub",
+    "category": "developer_platform",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "docs.github.com": {
+    "entity": "GitHub",
+    "category": "developer_platform",
+    "source_file": "trusted_domains/official_domains.json",
+    "confidence": "high"
+  },
+  "huggingface.co": {
+    "entity": "Hugging Face",
+    "category": "machine_learning",
+    "source_file": "trusted_domains/vendor_domains.json",
+    "confidence": "high"
+  },
+  "hf.co": {
+    "entity": "Hugging Face",
+    "category": "machine_learning",
+    "source_file": "trusted_domains/vendor_domains.json",
+    "confidence": "high"
+  },
+  "pytorch.org": {
+    "entity": "PyTorch",
+    "category": "machine_learning",
+    "source_file": "trusted_domains/vendor_domains.json",
+    "confidence": "high"
+  },
+  "docs.pytorch.org": {
+    "entity": "PyTorch",
+    "category": "machine_learning",
+    "source_file": "trusted_domains/vendor_domains.json",
+    "confidence": "high"
+  },
+  "nvidia.com": {
+    "entity": "NVIDIA",
+    "category": "ai_infrastructure",
+    "source_file": "trusted_domains/vendor_domains.json",
+    "confidence": "high"
+  },
+  "docs.nvidia.com": {
+    "entity": "NVIDIA",
+    "category": "ai_infrastructure",
+    "source_file": "trusted_domains/vendor_domains.json",
+    "confidence": "high"
+  },
+  "developer.nvidia.com": {
+    "entity": "NVIDIA",
+    "category": "ai_infrastructure",
+    "source_file": "trusted_domains/vendor_domains.json",
+    "confidence": "high"
+  },
+  "arxiv.org": {
+    "entity": "arXiv",
+    "category": "preprint_repository",
+    "source_file": "trusted_domains/academic_domains.json",
+    "confidence": "high"
+  },
+  "nist.gov": {
+    "entity": "NIST",
+    "category": "standards_organization",
+    "source_file": "trusted_domains/academic_domains.json",
+    "confidence": "high"
+  },
+  "csrc.nist.gov": {
+    "entity": "NIST",
+    "category": "standards_organization",
+    "source_file": "trusted_domains/academic_domains.json",
+    "confidence": "high"
+  },
+  "ietf.org": {
+    "entity": "IETF",
+    "category": "standards_organization",
+    "source_file": "trusted_domains/academic_domains.json",
+    "confidence": "high"
+  },
+  "rfc-editor.org": {
+    "entity": "IETF",
+    "category": "standards_organization",
+    "source_file": "trusted_domains/academic_domains.json",
+    "confidence": "high"
+  },
+  "datatracker.ietf.org": {
+    "entity": "IETF",
+    "category": "standards_organization",
+    "source_file": "trusted_domains/academic_domains.json",
+    "confidence": "high"
+  }
+}

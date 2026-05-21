@@ -1,0 +1,20 @@
+[
+  {
+    "tld": "xyz",
+    "risk_hint": "often_abused_in_fake_or_throwaway_domains",
+    "confidence": "low",
+    "use_as_weak_signal": true
+  },
+  {
+    "tld": "top",
+    "risk_hint": "may appear in low-reputation domains",
+    "confidence": "low",
+    "use_as_weak_signal": true
+  },
+  {
+    "tld": "click",
+    "risk_hint": "often used in campaign or redirect domains",
+    "confidence": "low",
+    "use_as_weak_signal": true
+  }
+]

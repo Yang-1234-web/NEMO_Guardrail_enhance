@@ -1,0 +1,23 @@
+{
+  "openai/evals": {
+    "name": "OpenAI Evals",
+    "url": "https://github.com/openai/evals",
+    "category": "llm_evaluation",
+    "source_file": "github_repos/known_repos.json",
+    "confidence": "high"
+  },
+  "nvidia/nemo-guardrails": {
+    "name": "NVIDIA NeMo Guardrails",
+    "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+    "category": "guardrails",
+    "source_file": "github_repos/known_repos.json",
+    "confidence": "high"
+  },
+  "langchain-ai/langchain": {
+    "name": "LangChain",
+    "url": "https://github.com/langchain-ai/langchain",
+    "category": "llm_framework",
+    "source_file": "github_repos/known_repos.json",
+    "confidence": "high"
+  }
+}

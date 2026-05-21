@@ -1,0 +1,49 @@
+[
+  {
+    "vendor": "Hugging Face",
+    "products": [
+      "Transformers",
+      "Datasets",
+      "Hub"
+    ],
+    "domains": [
+      "huggingface.co",
+      "hf.co"
+    ],
+    "category": "machine_learning",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "vendor": "PyTorch",
+    "products": [
+      "PyTorch"
+    ],
+    "domains": [
+      "pytorch.org",
+      "docs.pytorch.org"
+    ],
+    "category": "machine_learning",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  },
+  {
+    "vendor": "NVIDIA",
+    "products": [
+      "NeMo",
+      "NeMo Guardrails",
+      "CUDA"
+    ],
+    "domains": [
+      "nvidia.com",
+      "docs.nvidia.com",
+      "developer.nvidia.com"
+    ],
+    "category": "ai_infrastructure",
+    "confidence": "high",
+    "source": "manual_seed",
+    "updated_at": "2026-05-16"
+  }
+]
